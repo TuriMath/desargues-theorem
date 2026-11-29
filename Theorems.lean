@@ -2,3 +2,4 @@
 import Theorems.Desargues.A
 import Theorems.Desargues.B
 import Theorems.Desargues.Equiv
+import Theorems.Desargues.Proof

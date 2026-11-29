@@ -1,0 +1,14 @@
+{
+  "slug": "Desargues",
+  "issue": "TuriMath/desargues-theorem#1",
+  "tier": 2,
+  "source": "Wikipedia, Desargues's theorem; Freek 100 item 87",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Matrix.exists_mulVec_eq_zero_iff", "Matrix.exists_vecMul_eq_zero_iff", "Projectivization.mk_eq_mk_iff'"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved statement B in homogeneous coordinates and transported along equiv. Axial iff det[P,Q,R]=0 with P=(a×b)×(X×Y); det[P,Q,R]=M·det[XYZ]; det[abc]·det[a×X,b×Y,c×Z] = -M (ring identity). No case analysis on degenerate centres. Vertex-distinctness hypotheses turn out unused."
+}
